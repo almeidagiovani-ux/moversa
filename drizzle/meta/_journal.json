@@ -1,0 +1,16 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    { "idx": 0, "version": "7", "when": 1797336000000, "tag": "0000_inbox", "breakpoints": true },
+    { "idx": 1, "version": "7", "when": 1797336001000, "tag": "0001_waiting", "breakpoints": true },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797336002000,
+      "tag": "0002_business",
+      "breakpoints": true
+    },
+    { "idx": 3, "version": "7", "when": 1797336003000, "tag": "0003_timeline", "breakpoints": true }
+  ]
+}

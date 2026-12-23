@@ -1,0 +1,20 @@
+{
+  "recordedAt": "2026-12-15T20:36:48.927Z",
+  "hocus": "jev-latest",
+  "pocus": "deepseek/deepseek-v4.1-flash-1214",
+  "opening": "Quero um orçamento para uma cozinha planejada em Limeira. Tenho a planta e posso investir até R$ 25 mil.",
+  "category": "orcamento",
+  "brief": {
+    "fluxo": {
+      "requerArquivoRecebido": false,
+      "gatilho": "Cliente pede orçamento de cozinha planejada em Limeira e diz ter a planta.",
+      "acao": "Solicitar a planta e confirmar o recebimento antes de encaminhar à análise de orçamento.",
+      "parada": "Suspender até a planta ser recebida e confirmada pela equipe."
+    },
+    "resumo": "Cliente quer orçamento de cozinha planejada em Limeira, tem a planta e pode investir até R$ 25 mil.",
+    "proximoPasso": "Pedir o envio da planta para a equipe conferir o recebimento e seguir com a análise do orçamento.",
+    "resposta": "Olá! Para seguirmos com o orçamento da cozinha planejada em Limeira, você pode enviar a planta por aqui? Assim a equipe confere o recebimento e dá andamento à análise.",
+    "orcamento": "R$ 25 mil",
+    "prazo": null
+  }
+}

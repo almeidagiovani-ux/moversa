@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+test-results/
+playwright-report/
+coverage/
+.vite/
+*.local
+.pgdata/
+.DS_Store
+entregas/

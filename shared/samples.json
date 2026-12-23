@@ -1,0 +1,1137 @@
+[
+  {
+    "inputs": [
+      "Quero um orçamento para uma cozinha planejada em Limeira. Tenho a planta e posso investir até R$ 25 mil."
+    ],
+    "recordedAt": "2026-12-16T19:32:19.062Z",
+    "hocus": "jev-latest",
+    "pocus": "deepseek/deepseek-v4.1-flash-1214",
+    "report": {
+      "category": "orcamento",
+      "evidenceId": 1,
+      "brief": {
+        "fluxo": {
+          "requerArquivoRecebido": true,
+          "gatilho": "Após o atendente confirmar que recebeu o arquivo legível",
+          "acao": "Triagem do pedido e conferência da planta recebida para orçamento.",
+          "parada": "Concluir a triagem e encaminhar ao setor de orçamento."
+        },
+        "resumo": "Cliente quer orçamento de cozinha planejada em Limeira, tem a planta e pode investir até R$ 25 mil.",
+        "proximoPasso": "Confirmar o recebimento da planta e seguir com a triagem do orçamento.",
+        "resposta": "Entendi: orçamento de cozinha planejada em Limeira, com planta e investimento de até R$ 25 mil. Pode me confirmar se a planta já foi enviada?",
+        "orcamento": null,
+        "prazo": null
+      },
+      "jev": "ok",
+      "openRouter": "ok",
+      "scores": {
+        "pedido": 0.98,
+        "intencao": 1,
+        "evidencia": 1
+      },
+      "needs": ["arquivo"],
+      "observations": {
+        "ambiente": {
+          "status": "ok",
+          "valor": "cozinha",
+          "messageId": 1
+        },
+        "medidas": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "configuracao": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "material": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "investimento": {
+          "status": "ok",
+          "valor": "R$ 25 mil",
+          "messageId": 1
+        },
+        "prazo": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "cidade": {
+          "status": "ok",
+          "valor": "Limeira",
+          "messageId": 1
+        },
+        "arquivo": {
+          "status": "ok",
+          "valor": "Tenho a planta",
+          "messageId": 1
+        },
+        "decisor": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        }
+      },
+      "through": 1
+    },
+    "changes": [
+      {
+        "field": "intencao",
+        "value": "orçamento para uma cozinha planejada",
+        "messageId": 1,
+        "category": "orcamento"
+      },
+      {
+        "field": "resumo",
+        "value": "cozinha planejada em Limeira",
+        "messageId": 1
+      },
+      {
+        "field": "investimento",
+        "value": "R$ 25 mil",
+        "messageId": 1
+      }
+    ]
+  },
+  {
+    "inputs": [
+      "Quero um orçamento para uma cozinha planejada em Limeira. Tenho a planta e posso investir até R$ 25 mil.",
+      "Acabei de enviar a planta. Preciso da cozinha antes de março. Conseguem conferir o arquivo?"
+    ],
+    "recordedAt": "2026-12-16T19:32:22.614Z",
+    "hocus": "jev-latest",
+    "pocus": "deepseek/deepseek-v4.1-flash-1214",
+    "report": {
+      "category": "orcamento",
+      "evidenceId": 1,
+      "brief": {
+        "fluxo": {
+          "requerArquivoRecebido": false,
+          "gatilho": "Cliente pede conferência da planta enviada para orçamento de cozinha.",
+          "acao": "Conferir se a planta chegou e registrar o pedido de orçamento.",
+          "parada": "Concluir a conferência do arquivo e informar o próximo passo."
+        },
+        "resumo": "Orçamento de cozinha planejada em Limeira, com planta enviada e investimento de até R$ 25 mil.",
+        "proximoPasso": "Conferir o arquivo da planta enviado pelo cliente.",
+        "resposta": "Vou verificar se a planta chegou para seguir com o orçamento da cozinha. Pode confirmar se o arquivo enviado é a planta do local?",
+        "orcamento": null,
+        "prazo": null
+      },
+      "jev": "ok",
+      "openRouter": "ok",
+      "scores": {
+        "pedido": 0.98,
+        "intencao": 0.94,
+        "evidencia": 1
+      },
+      "needs": [],
+      "observations": {
+        "ambiente": {
+          "status": "ok",
+          "valor": "cozinha",
+          "messageId": 1
+        },
+        "medidas": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "configuracao": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "material": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "investimento": {
+          "status": "ok",
+          "valor": "R$ 25 mil",
+          "messageId": 1
+        },
+        "prazo": {
+          "status": "ok",
+          "valor": "antes de março",
+          "messageId": 2
+        },
+        "cidade": {
+          "status": "ok",
+          "valor": "Limeira",
+          "messageId": 1
+        },
+        "arquivo": {
+          "status": "ok",
+          "valor": "a planta",
+          "messageId": 1
+        },
+        "decisor": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        }
+      },
+      "through": 2
+    },
+    "changes": [
+      {
+        "field": "intencao",
+        "value": "Quero um orçamento para uma cozinha planejada",
+        "messageId": 1,
+        "category": "orcamento"
+      },
+      {
+        "field": "resumo",
+        "value": "cozinha planejada em Limeira",
+        "messageId": 1
+      },
+      {
+        "field": "investimento",
+        "value": "R$ 25 mil",
+        "messageId": 1
+      },
+      {
+        "field": "prazo",
+        "value": "antes de março",
+        "messageId": 2
+      },
+      {
+        "field": "proximo_passo",
+        "value": "Conseguem conferir o arquivo?",
+        "messageId": 2
+      }
+    ]
+  },
+  {
+    "inputs": [
+      "Podem visitar meu apartamento para medir o quarto? Quero um armário de parede inteira. Tenho a sexta à tarde livre."
+    ],
+    "recordedAt": "2026-12-16T19:32:24.531Z",
+    "hocus": "jev-latest",
+    "pocus": "deepseek/deepseek-v4.1-flash-1214",
+    "report": {
+      "category": "medicao",
+      "evidenceId": 1,
+      "brief": {
+        "fluxo": {
+          "requerArquivoRecebido": false,
+          "gatilho": "Cliente pede visita para medir o quarto e informa sexta à tarde livre.",
+          "acao": "Triagem interna para agendar medição do quarto e confirmar disponibilidade.",
+          "parada": "Aguardar confirmação do agendamento da medição."
+        },
+        "resumo": "Cliente quer armário de parede inteira no quarto e pede visita para medição.",
+        "proximoPasso": "Confirmar a disponibilidade para a medição na sexta à tarde.",
+        "resposta": "Podemos verificar a agenda para a medição do quarto na sexta à tarde. Qual é o endereço do apartamento?",
+        "orcamento": null,
+        "prazo": null
+      },
+      "jev": "ok",
+      "openRouter": "ok",
+      "scores": {
+        "pedido": 0.97,
+        "intencao": 0.99,
+        "evidencia": 1
+      },
+      "needs": [],
+      "observations": {
+        "ambiente": {
+          "status": "ok",
+          "valor": "quarto",
+          "messageId": 1
+        },
+        "medidas": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "configuracao": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "material": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "investimento": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "prazo": {
+          "status": "ok",
+          "valor": "sexta à tarde",
+          "messageId": 1
+        },
+        "cidade": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "arquivo": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "decisor": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        }
+      },
+      "through": 1
+    },
+    "changes": [
+      {
+        "field": "intencao",
+        "value": "Podem visitar meu apartamento para medir o quarto?",
+        "messageId": 1,
+        "category": "medicao"
+      },
+      {
+        "field": "resumo",
+        "value": "Quero um armário de parede inteira.",
+        "messageId": 1
+      },
+      {
+        "field": "proximo_passo",
+        "value": "Podem visitar meu apartamento para medir o quarto?",
+        "messageId": 1
+      }
+    ]
+  },
+  {
+    "inputs": [
+      "Podem visitar meu apartamento para medir o quarto? Quero um armário de parede inteira. Tenho a sexta à tarde livre.",
+      "Mudou minha agenda. Só consigo na segunda de manhã. Podem verificar?"
+    ],
+    "recordedAt": "2026-12-16T19:32:26.424Z",
+    "hocus": "jev-latest",
+    "pocus": "deepseek/deepseek-v4.1-flash-1214",
+    "report": {
+      "category": "medicao",
+      "evidenceId": 1,
+      "brief": {
+        "fluxo": {
+          "requerArquivoRecebido": false,
+          "gatilho": "Cliente pede visita para medir o quarto e informa nova disponibilidade.",
+          "acao": "Verificar a agenda de medição para segunda de manhã e confirmar a visita.",
+          "parada": "Aguardar confirmação da agenda antes de agendar a visita."
+        },
+        "resumo": "Cliente quer visita para medir o quarto e instalar armário de parede inteira; agora só pode segunda de manhã.",
+        "proximoPasso": "Verificar a agenda de medição para segunda de manhã.",
+        "resposta": "Vou verificar a agenda para segunda de manhã e retorno com a confirmação da visita de medição.",
+        "orcamento": null,
+        "prazo": null
+      },
+      "jev": "ok",
+      "openRouter": "ok",
+      "scores": {
+        "pedido": 0.97,
+        "intencao": 1,
+        "evidencia": 1
+      },
+      "needs": [],
+      "observations": {
+        "ambiente": {
+          "status": "ok",
+          "valor": "quarto",
+          "messageId": 1
+        },
+        "medidas": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "configuracao": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "material": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "investimento": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "prazo": {
+          "status": "ok",
+          "valor": "segunda de manhã",
+          "messageId": 2
+        },
+        "cidade": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "arquivo": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "decisor": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        }
+      },
+      "through": 2
+    },
+    "changes": [
+      {
+        "field": "intencao",
+        "value": "Podem visitar meu apartamento para medir o quarto? Quero um armário de parede inteira. Tenho a sexta à tarde livre.",
+        "messageId": 1,
+        "category": "medicao"
+      }
+    ]
+  },
+  {
+    "inputs": [
+      "Já fechei os móveis do escritório. Qual é a previsão de montagem? A equipe volta para cá na quinta."
+    ],
+    "recordedAt": "2026-12-16T19:32:28.966Z",
+    "hocus": "jev-latest",
+    "pocus": "deepseek/deepseek-v4.1-flash-1214",
+    "report": {
+      "category": "andamento",
+      "evidenceId": 1,
+      "brief": {
+        "fluxo": {
+          "requerArquivoRecebido": false,
+          "gatilho": "Cliente informa que fechou os móveis do escritório e pergunta a previsão de montagem.",
+          "acao": "Consultar o pedido fechado e verificar a previsão de montagem para o escritório.",
+          "parada": "Informar a previsão de montagem ou retornar ao cliente após a consulta."
+        },
+        "resumo": "Cliente já fechou os móveis do escritório e quer saber a previsão de montagem; a equipe retorna na quinta.",
+        "proximoPasso": "Consultar o pedido fechado e verificar a previsão de montagem do escritório.",
+        "resposta": "Vou verificar a previsão de montagem dos móveis do escritório no seu pedido. A equipe retorna na quinta, certo?",
+        "orcamento": null,
+        "prazo": null
+      },
+      "jev": "ok",
+      "openRouter": "ok",
+      "scores": {
+        "pedido": 0.91,
+        "intencao": 1,
+        "evidencia": 0.96
+      },
+      "needs": [],
+      "observations": {
+        "ambiente": {
+          "status": "ok",
+          "valor": "escritório",
+          "messageId": 1
+        },
+        "medidas": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "configuracao": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "material": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "investimento": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "prazo": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "cidade": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "arquivo": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "decisor": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        }
+      },
+      "through": 1
+    },
+    "changes": [
+      {
+        "field": "intencao",
+        "value": "Qual é a previsão de montagem?",
+        "messageId": 1,
+        "category": "andamento"
+      },
+      {
+        "field": "resumo",
+        "value": "Já fechei os móveis do escritório. Qual é a previsão de montagem? A equipe volta para cá na quinta.",
+        "messageId": 1
+      }
+    ]
+  },
+  {
+    "inputs": [
+      "Já fechei os móveis do escritório. Qual é a previsão de montagem? A equipe volta para cá na quinta.",
+      "Achei o número do pedido, é MOV-204. Preciso confirmar o acesso ao prédio com a portaria."
+    ],
+    "recordedAt": "2026-12-16T19:32:31.459Z",
+    "hocus": "jev-latest",
+    "pocus": "deepseek/deepseek-v4.1-flash-1214",
+    "report": {
+      "category": "andamento",
+      "evidenceId": 1,
+      "brief": {
+        "fluxo": {
+          "requerArquivoRecebido": false,
+          "gatilho": "Cliente informa pedido fechado e pergunta a previsão de montagem.",
+          "acao": "Consultar o pedido MOV-204 e verificar a previsão de montagem.",
+          "parada": "Informar a previsão de montagem e confirmar o acesso com a portaria."
+        },
+        "resumo": "Cliente fechou os móveis do escritório e quer a previsão de montagem do pedido MOV-204.",
+        "proximoPasso": "Confirmar o acesso ao prédio com a portaria.",
+        "resposta": "Vou verificar a previsão de montagem do pedido MOV-204. A equipe precisa confirmar o acesso ao prédio com a portaria antes da visita?",
+        "orcamento": null,
+        "prazo": null
+      },
+      "jev": "ok",
+      "openRouter": "ok",
+      "scores": {
+        "pedido": 0.94,
+        "intencao": 1,
+        "evidencia": 0.97
+      },
+      "needs": [],
+      "observations": {
+        "ambiente": {
+          "status": "ok",
+          "valor": "escritório",
+          "messageId": 1
+        },
+        "medidas": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "configuracao": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "material": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "investimento": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "prazo": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "cidade": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "arquivo": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "decisor": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        }
+      },
+      "through": 2
+    },
+    "changes": [
+      {
+        "field": "intencao",
+        "value": "Qual é a previsão de montagem?",
+        "messageId": 1,
+        "category": "andamento"
+      },
+      {
+        "field": "resumo",
+        "value": "Já fechei os móveis do escritório.",
+        "messageId": 1
+      },
+      {
+        "field": "proximo_passo",
+        "value": "Preciso confirmar o acesso ao prédio com a portaria.",
+        "messageId": 2
+      }
+    ]
+  },
+  {
+    "inputs": [
+      "Depois da instalação, a porta do armário do banheiro começou a raspar. Como peço assistência?"
+    ],
+    "recordedAt": "2026-12-16T19:32:34.783Z",
+    "hocus": "jev-latest",
+    "pocus": "deepseek/deepseek-v4.1-flash-1214",
+    "report": {
+      "category": "pos_venda",
+      "evidenceId": 1,
+      "brief": {
+        "fluxo": {
+          "requerArquivoRecebido": false,
+          "gatilho": "Cliente relata porta do armário do banheiro raspando após a instalação.",
+          "acao": "Triagem de pós-venda para registrar o relato e orientar a abertura da assistência.",
+          "parada": "Suspender até o cliente informar os dados necessários para a assistência."
+        },
+        "resumo": "Cliente pede assistência porque a porta do armário do banheiro começou a raspar após a instalação.",
+        "proximoPasso": ":null",
+        "resposta": "Entendi. Para encaminhar a assistência, você pode informar o número do pedido ou os dados da compra?",
+        "orcamento": null,
+        "prazo": null
+      },
+      "jev": "ok",
+      "openRouter": "ok",
+      "scores": {
+        "pedido": 0.95,
+        "intencao": 1,
+        "evidencia": 1
+      },
+      "needs": [],
+      "observations": {
+        "ambiente": {
+          "status": "ok",
+          "valor": "armário do banheiro",
+          "messageId": 1
+        },
+        "medidas": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "configuracao": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "material": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "investimento": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "prazo": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "cidade": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "arquivo": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "decisor": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        }
+      },
+      "through": 1
+    },
+    "changes": [
+      {
+        "field": "intencao",
+        "value": "Depois da instalação, a porta do armário do banheiro começou a raspar. Como peço assistência?",
+        "messageId": 1,
+        "category": "pos_venda"
+      }
+    ]
+  },
+  {
+    "inputs": [
+      "Depois da instalação, a porta do armário do banheiro começou a raspar. Como peço assistência?",
+      "Já tenho fotos e o pedido MOV-321. A instalação foi no mês passado."
+    ],
+    "recordedAt": "2026-12-16T19:32:37.139Z",
+    "hocus": "jev-latest",
+    "pocus": "deepseek/deepseek-v4.1-flash-1214",
+    "report": {
+      "category": "pos_venda",
+      "evidenceId": 1,
+      "brief": {
+        "fluxo": {
+          "requerArquivoRecebido": true,
+          "gatilho": "Após o atendente confirmar que recebeu o arquivo legível",
+          "acao": "Triagem de pós-venda para conferir fotos e pedido MOV-321 e encaminhar à assistência.",
+          "parada": "Concluir a triagem e orientar o próximo passo da assistência."
+        },
+        "resumo": "Porta do armário do banheiro começou a raspar após a instalação; cliente tem fotos e pedido MOV-321.",
+        "proximoPasso": ".",
+        "resposta": "Vou encaminhar seu relato à assistência com as fotos e o pedido MOV-321. Pode me confirmar se as fotos mostram o ponto onde a porta raspa?",
+        "orcamento": null,
+        "prazo": null
+      },
+      "jev": "ok",
+      "openRouter": "ok",
+      "scores": {
+        "pedido": 0.97,
+        "intencao": 1,
+        "evidencia": 1
+      },
+      "needs": ["arquivo"],
+      "observations": {
+        "ambiente": {
+          "status": "ok",
+          "valor": "banheiro",
+          "messageId": 1
+        },
+        "medidas": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "configuracao": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "material": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "investimento": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "prazo": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "cidade": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "arquivo": {
+          "status": "ok",
+          "valor": "fotos",
+          "messageId": 2
+        },
+        "decisor": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        }
+      },
+      "through": 2
+    },
+    "changes": [
+      {
+        "field": "intencao",
+        "value": "Depois da instalação, a porta do armário do banheiro começou a raspar. Como peço assistência?",
+        "messageId": 1,
+        "category": "pos_venda"
+      }
+    ]
+  },
+  {
+    "inputs": [
+      "Queria orçar um armário de lavanderia. Meu limite é R$ 8 mil. Ainda não tenho medidas."
+    ],
+    "recordedAt": "2026-12-16T19:32:39.953Z",
+    "hocus": "jev-latest",
+    "pocus": "deepseek/deepseek-v4.1-flash-1214",
+    "report": {
+      "category": "orcamento",
+      "evidenceId": 1,
+      "brief": {
+        "fluxo": {
+          "requerArquivoRecebido": false,
+          "gatilho": "Cliente pede orçamento de armário de lavanderia com limite de R$ 8 mil.",
+          "acao": "Triagem do pedido de orçamento e coleta de medidas e configuração do armário.",
+          "parada": "Quando as medidas e a configuração forem informadas ou o cliente encerrar."
+        },
+        "resumo": "Cliente quer orçar um armário de lavanderia, com limite de R$ 8 mil, e ainda não tem medidas.",
+        "proximoPasso": "Solicitar as medidas do local e a configuração desejada do armário.",
+        "resposta": "Entendi que você quer orçar um armário de lavanderia com limite de R$ 8 mil. Para seguir, você já tem as medidas do local ou a configuração desejada (portas, gavetas ou prateleiras)?",
+        "orcamento": null,
+        "prazo": null
+      },
+      "jev": "ok",
+      "openRouter": "ok",
+      "scores": {
+        "pedido": 0.98,
+        "intencao": 1,
+        "evidencia": 1
+      },
+      "needs": ["medidas", "configuracao"],
+      "observations": {
+        "ambiente": {
+          "status": "ok",
+          "valor": "lavanderia",
+          "messageId": 1
+        },
+        "medidas": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "configuracao": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "material": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "investimento": {
+          "status": "ok",
+          "valor": "R$ 8 mil",
+          "messageId": 1
+        },
+        "prazo": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "cidade": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "arquivo": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "decisor": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        }
+      },
+      "through": 1
+    },
+    "changes": [
+      {
+        "field": "intencao",
+        "value": "Queria orçar um armário de lavanderia.",
+        "messageId": 1,
+        "category": "orcamento"
+      },
+      {
+        "field": "investimento",
+        "value": "R$ 8 mil",
+        "messageId": 1
+      },
+      {
+        "field": "resumo",
+        "value": "Queria orçar um armário de lavanderia. Meu limite é R$ 8 mil. Ainda não tenho medidas.",
+        "messageId": 1
+      }
+    ]
+  },
+  {
+    "inputs": [
+      "Queria orçar um armário de lavanderia. Meu limite é R$ 8 mil. Ainda não tenho medidas.",
+      "Corrigindo o limite, agora consigo até R$ 6 mil. O espaço mede 2 m por 1,5 m. Dá para começar com essas medidas?"
+    ],
+    "recordedAt": "2026-12-16T19:32:42.226Z",
+    "hocus": "jev-latest",
+    "pocus": "deepseek/deepseek-v4.1-flash-1214",
+    "report": {
+      "category": "orcamento",
+      "evidenceId": 1,
+      "brief": {
+        "fluxo": {
+          "requerArquivoRecebido": false,
+          "gatilho": "Cliente informa medidas do espaço e limite de R$ 6 mil para armário de lavanderia.",
+          "acao": "Triagem do pedido de orçamento de armário de lavanderia com as medidas informadas.",
+          "parada": "Concluir a triagem e encaminhar ao setor responsável pelo orçamento."
+        },
+        "resumo": "Cliente quer orçar armário de lavanderia, com limite de R$ 6 mil e espaço de 2 m por 1,5 m.",
+        "proximoPasso": "Confirmar a triagem do pedido de orçamento com as medidas informadas.",
+        "resposta": "Entendi: você quer orçar um armário de lavanderia, com limite de R$ 6 mil e espaço de 2 m por 1,5 m. Vou encaminhar essas informações para a triagem do orçamento.",
+        "orcamento": null,
+        "prazo": null
+      },
+      "jev": "ok",
+      "openRouter": "ok",
+      "scores": {
+        "pedido": 0.98,
+        "intencao": 0.99,
+        "evidencia": 1
+      },
+      "needs": ["medidas", "investimento"],
+      "observations": {
+        "ambiente": {
+          "status": "ok",
+          "valor": "lavanderia",
+          "messageId": 1
+        },
+        "medidas": {
+          "status": "ok",
+          "valor": "2 m por 1,5 m",
+          "messageId": 2
+        },
+        "configuracao": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "material": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "investimento": {
+          "status": "ok",
+          "valor": "R$ 6 mil",
+          "messageId": 2
+        },
+        "prazo": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "cidade": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "arquivo": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "decisor": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        }
+      },
+      "through": 2
+    },
+    "changes": [
+      {
+        "field": "intencao",
+        "value": "Queria orçar um armário de lavanderia.",
+        "messageId": 1,
+        "category": "orcamento"
+      },
+      {
+        "field": "investimento",
+        "value": "R$ 6 mil",
+        "messageId": 2
+      },
+      {
+        "field": "resumo",
+        "value": "O espaço mede 2 m por 1,5 m.",
+        "messageId": 2
+      }
+    ]
+  },
+  {
+    "inputs": ["Bom dia, vocês podem me ajudar?"],
+    "recordedAt": "2026-12-16T19:32:44.818Z",
+    "hocus": "jev-latest",
+    "pocus": "deepseek/deepseek-v4.1-flash-1214",
+    "report": {
+      "category": null,
+      "evidenceId": null,
+      "brief": {
+        "fluxo": null,
+        "resumo": "Cliente cumprimenta e pede ajuda, sem pedido identificável.",
+        "proximoPasso": "Perguntar como a loja pode ajudar.",
+        "resposta": "Bom dia! Como posso ajudar você hoje?",
+        "orcamento": null,
+        "prazo": null
+      },
+      "jev": "review",
+      "openRouter": "ok",
+      "scores": {
+        "pedido": 0.05,
+        "intencao": 0.94,
+        "evidencia": 0.76
+      },
+      "needs": [],
+      "observations": {
+        "ambiente": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "medidas": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "configuracao": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "material": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "investimento": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "prazo": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "cidade": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "arquivo": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "decisor": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        }
+      },
+      "through": 1
+    },
+    "changes": []
+  },
+  {
+    "inputs": [
+      "Bom dia, vocês podem me ajudar?",
+      "É para uma varanda gourmet semiaberta. Queria um orçamento para o balcão e saber quais materiais combinam com esse uso."
+    ],
+    "recordedAt": "2026-12-16T19:32:46.593Z",
+    "hocus": "jev-latest",
+    "pocus": "deepseek/deepseek-v4.1-flash-1214",
+    "report": {
+      "category": "orcamento",
+      "evidenceId": 2,
+      "brief": {
+        "fluxo": {
+          "requerArquivoRecebido": false,
+          "gatilho": "Cliente pede orçamento para balcão em varanda gourmet semiaberta.",
+          "acao": "Triagem do pedido e coleta de dados para orçamento do balcão.",
+          "parada": "Suspender até obter os dados necessários para orçar."
+        },
+        "resumo": "Cliente quer orçamento para balcão em varanda gourmet semiaberta e orientação sobre materiais adequados ao uso.",
+        "proximoPasso": ":null",
+        "resposta": "Posso ajudar com o orçamento do balcão para a varanda gourmet semiaberta. Qual é a medida aproximada do espaço onde ele será instalado?",
+        "orcamento": null,
+        "prazo": null
+      },
+      "jev": "ok",
+      "openRouter": "ok",
+      "scores": {
+        "pedido": 0.97,
+        "intencao": 1,
+        "evidencia": 0.97
+      },
+      "needs": [],
+      "observations": {
+        "ambiente": {
+          "status": "ok",
+          "valor": "varanda gourmet semiaberta",
+          "messageId": 2
+        },
+        "medidas": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "configuracao": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "material": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "investimento": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "prazo": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "cidade": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "arquivo": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        },
+        "decisor": {
+          "status": "faltando",
+          "valor": null,
+          "messageId": null
+        }
+      },
+      "through": 2
+    },
+    "changes": [
+      {
+        "field": "intencao",
+        "value": "É para uma varanda gourmet semiaberta. Queria um orçamento para o balcão e saber quais materiais combinam com esse uso.",
+        "messageId": 2,
+        "category": "orcamento"
+      }
+    ]
+  }
+]
